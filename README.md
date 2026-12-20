@@ -121,5 +121,5 @@ streamlit run app.py
 
 **AuraNote — Turn conversations into actionable knowledge.**
 <img width="1353" height="632" alt="Screenshot 2026-12-20 182921" src="https://github.com/user-attachments/assets/8fdf4c88-9cb0-481a-b69d-c93381fd6291" />
-<img width="1354" height="629" alt="Screenshot 2026-12-20 202817" src="https://github.com/user-attachments/assets/b02c5f6f-b23b-4487-b09c-941c4bebc97a" />
+
 
